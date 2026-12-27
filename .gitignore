@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+experiments/*/model/*.pth
+data/
+storage/
+*.pth
+*.npz
+node_modules/
+.ipynb_checkpoints/
+# keep the small saved logits so calibration can be re-run without a GPU
+!experiments/*/predictions/*.npz
+# images from APTOS / Messidor-2 may not be redistributed
+results/figures/sample_grid.png
+# local secrets, never commit
+kaggle.json
+.env

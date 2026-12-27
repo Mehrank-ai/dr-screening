@@ -1,0 +1,11 @@
+{
+  "run": "v01_effnetb3_baseline",
+  "temperature": 1.0619,
+  "tau": 0.6469,
+  "target_accuracy": 0.9,
+  "fitted_on": [
+    "aptos_val"
+  ],
+  "n_val": 549,
+  "confidence": "max softmax(logits / T)"
+}

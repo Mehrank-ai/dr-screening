@@ -1,0 +1,26 @@
+# Local (laptop) environment, Python 3.11, CPU only.
+# Install the CPU build of torch first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# then:  pip install -r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+timm>=1.0
+opencv-python
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+tqdm
+pillow
+grad-cam
+# Step 7-8
+requests
+fastapi
+uvicorn[standard]
+python-multipart
+reportlab
+pydantic
+gradio

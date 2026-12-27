@@ -1,0 +1,12 @@
+{
+  "run": "v02_effnetb3_multisource",
+  "temperature": 1.0402,
+  "tau": 0.7643,
+  "target_accuracy": 0.9,
+  "fitted_on": [
+    "aptos_val",
+    "messidor2_val"
+  ],
+  "n_val": 824,
+  "confidence": "max softmax(logits / T)"
+}

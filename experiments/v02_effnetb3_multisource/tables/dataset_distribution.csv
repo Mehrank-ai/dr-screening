@@ -1,0 +1,9 @@
+dataset,split,grade_0,grade_1,grade_2,grade_3,grade_4,total
+aptos,test,271,56,150,29,44,550
+aptos,train,1263,259,699,135,207,2563
+aptos,val,271,55,150,29,44,549
+idrid,idrid_test,34,5,32,19,13,103
+idrid,idrid_train,134,20,136,74,49,413
+messidor2,test,352,72,85,13,17,539
+messidor2,train,514,164,210,36,6,930
+messidor2,val,151,34,52,26,12,275

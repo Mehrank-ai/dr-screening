@@ -1,0 +1,105 @@
+[06:14:46] RUN v02_effnetb3_multisource | GPUs: ['Tesla T4', 'Tesla T4']
+[06:14:46] train images per source: {'aptos': 2563, 'messidor2': 930, 'idrid': 413} | val: {'aptos': 549, 'messidor2': 275}
+[06:14:46] 
+                       grade_0  grade_1  grade_2  grade_3  grade_4  total
+dataset   split                                                          
+aptos     test             271       56      150       29       44    550
+          train           1263      259      699      135      207   2563
+          val              271       55      150       29       44    549
+idrid     idrid_test        34        5       32       19       13    103
+          idrid_train      134       20      136       74       49    413
+messidor2 test             352       72       85       13       17    539
+          train            514      164      210       36        6    930
+          val              151       34       52       26       12    275
+[06:14:49] params (M): 10.7 | class weights: [0.5039, 1.0466, 0.6814, 1.4073, 1.3609]
+[06:24:41] ep 01 | train loss 1.414 QWK 0.591 | val loss 1.239 QWK 0.7466 (APTOS 0.829, Messidor-2 0.665) acc 0.704 | 9.9 min  <- best, saved
+[06:33:19] ep 02 | train loss 1.098 QWK 0.798 | val loss 0.963 QWK 0.8264 (APTOS 0.874, Messidor-2 0.779) acc 0.766 | 8.6 min  <- best, saved
+[06:42:19] ep 03 | train loss 0.979 QWK 0.846 | val loss 0.957 QWK 0.8270 (APTOS 0.860, Messidor-2 0.794) acc 0.769 | 9.0 min  <- best, saved
+[06:51:15] ep 04 | train loss 0.904 QWK 0.863 | val loss 0.916 QWK 0.8541 (APTOS 0.872, Messidor-2 0.836) acc 0.771 | 8.9 min  <- best, saved
+[07:00:09] ep 05 | train loss 0.847 QWK 0.883 | val loss 0.998 QWK 0.8324 (APTOS 0.859, Messidor-2 0.806) acc 0.755 | 8.9 min
+[07:09:05] ep 06 | train loss 0.809 QWK 0.896 | val loss 0.964 QWK 0.8088 (APTOS 0.848, Messidor-2 0.770) acc 0.777 | 8.9 min
+[07:18:00] ep 07 | train loss 0.762 QWK 0.908 | val loss 0.981 QWK 0.8224 (APTOS 0.861, Messidor-2 0.784) acc 0.757 | 8.9 min
+[07:26:54] ep 08 | train loss 0.709 QWK 0.922 | val loss 1.089 QWK 0.8482 (APTOS 0.867, Messidor-2 0.829) acc 0.738 | 8.9 min
+[07:35:48] ep 09 | train loss 0.669 QWK 0.935 | val loss 0.988 QWK 0.8695 (APTOS 0.880, Messidor-2 0.859) acc 0.807 | 8.9 min  <- best, saved
+[07:44:43] ep 10 | train loss 0.619 QWK 0.940 | val loss 0.991 QWK 0.8558 (APTOS 0.875, Messidor-2 0.836) acc 0.783 | 8.9 min
+[07:53:42] ep 11 | train loss 0.558 QWK 0.961 | val loss 1.023 QWK 0.8440 (APTOS 0.877, Messidor-2 0.811) acc 0.785 | 9.0 min
+[08:02:33] ep 12 | train loss 0.508 QWK 0.967 | val loss 0.995 QWK 0.8569 (APTOS 0.898, Messidor-2 0.815) acc 0.806 | 8.8 min
+[08:11:27] ep 13 | train loss 0.468 QWK 0.978 | val loss 1.007 QWK 0.8558 (APTOS 0.881, Messidor-2 0.830) acc 0.805 | 8.9 min
+[08:20:24] ep 14 | train loss 0.443 QWK 0.982 | val loss 1.045 QWK 0.8408 (APTOS 0.857, Messidor-2 0.825) acc 0.773 | 8.9 min
+[08:29:22] ep 15 | train loss 0.424 QWK 0.986 | val loss 1.027 QWK 0.8495 (APTOS 0.869, Messidor-2 0.830) acc 0.786 | 9.0 min
+[08:38:27] ep 16 | train loss 0.402 QWK 0.990 | val loss 1.025 QWK 0.8558 (APTOS 0.872, Messidor-2 0.840) acc 0.802 | 9.1 min
+[08:47:21] ep 17 | train loss 0.395 QWK 0.991 | val loss 1.035 QWK 0.8430 (APTOS 0.859, Messidor-2 0.827) acc 0.795 | 8.9 min
+[08:56:12] ep 18 | train loss 0.386 QWK 0.993 | val loss 1.047 QWK 0.8469 (APTOS 0.868, Messidor-2 0.826) acc 0.797 | 8.8 min
+[09:05:05] ep 19 | train loss 0.383 QWK 0.992 | val loss 1.040 QWK 0.8481 (APTOS 0.858, Messidor-2 0.838) acc 0.796 | 8.9 min
+[09:13:59] ep 20 | train loss 0.380 QWK 0.992 | val loss 1.038 QWK 0.8516 (APTOS 0.864, Messidor-2 0.840) acc 0.795 | 8.9 min
+[09:13:59] BEST validation QWK: 0.8695 at epoch 9
+[09:14:41] 
+=== aptos_val (n=549) QWK 0.8799 | acc 0.820 | referable AUC 0.967
+                  precision    recall  f1-score   support
+
+           No DR      0.993     0.978     0.985       271
+       Mild NPDR      0.585     0.564     0.574        55
+   Moderate NPDR      0.733     0.807     0.768       150
+     Severe NPDR      0.382     0.448     0.413        29
+Proliferative DR      0.667     0.455     0.541        44
+
+        accuracy                          0.820       549
+       macro avg      0.672     0.650     0.656       549
+    weighted avg      0.823     0.820     0.819       549
+
+[09:15:27] 
+=== aptos_test (n=550) QWK 0.8980 | acc 0.818 | referable AUC 0.978
+                  precision    recall  f1-score   support
+
+           No DR      0.989     0.985     0.987       271
+       Mild NPDR      0.647     0.589     0.617        56
+   Moderate NPDR      0.747     0.767     0.757       150
+     Severe NPDR      0.316     0.414     0.358        29
+Proliferative DR      0.622     0.523     0.568        44
+
+        accuracy                          0.818       550
+       macro avg      0.664     0.656     0.657       550
+    weighted avg      0.823     0.818     0.820       550
+
+[09:15:51] 
+=== messidor2_val (n=275) QWK 0.8592 | acc 0.782 | referable AUC 0.955
+                  precision    recall  f1-score   support
+
+           No DR      0.848     0.927     0.886       151
+       Mild NPDR      0.550     0.324     0.407        34
+   Moderate NPDR      0.740     0.712     0.725        52
+     Severe NPDR      0.649     0.923     0.762        26
+Proliferative DR      1.000     0.250     0.400        12
+
+        accuracy                          0.782       275
+       macro avg      0.757     0.627     0.636       275
+    weighted avg      0.779     0.782     0.764       275
+
+[09:16:36] 
+=== messidor2_test (n=539) QWK 0.8306 | acc 0.790 | referable AUC 0.958
+                  precision    recall  f1-score   support
+
+           No DR      0.853     0.969     0.907       352
+       Mild NPDR      0.500     0.222     0.308        72
+   Moderate NPDR      0.794     0.635     0.706        85
+     Severe NPDR      0.333     0.923     0.490        13
+Proliferative DR      1.000     0.176     0.300        17
+
+        accuracy                          0.790       539
+       macro avg      0.696     0.585     0.542       539
+    weighted avg      0.788     0.790     0.766       539
+
+[09:16:50] 
+=== idrid_test (n=103) QWK 0.6871 | acc 0.602 | referable AUC 0.926
+                  precision    recall  f1-score   support
+
+           No DR      0.765     0.765     0.765        34
+       Mild NPDR      0.000     0.000     0.000         5
+   Moderate NPDR      0.613     0.594     0.603        32
+     Severe NPDR      0.429     0.789     0.556        19
+Proliferative DR      0.667     0.154     0.250        13
+
+        accuracy                          0.602       103
+       macro avg      0.495     0.460     0.435       103
+    weighted avg      0.606     0.602     0.574       103
+

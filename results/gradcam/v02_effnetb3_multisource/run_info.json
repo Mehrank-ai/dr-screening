@@ -1,0 +1,42 @@
+{
+  "exp": "v02_effnetb3_multisource",
+  "checkpoint": "/kaggle/input/notebooks/najeebafridy/v02-effnetb3-multisource/v02_effnetb3_multisource/model/effnet_b3_best.pth",
+  "arch": "tf_efficientnet_b3.ns_jft_in1k",
+  "img_size": 512,
+  "target_layer": "BatchNormAct2d",
+  "method": "Grad-CAM for the predicted grade",
+  "n_images": 81,
+  "finished": "2026-12-27T12:35:33",
+  "table4": {
+    "Grad-CAM (true)": {
+      "energy_in": 0.0607,
+      "energy_ratio": 2.2158,
+      "top_precision": 0.093,
+      "top_recall": 0.3432,
+      "pointing_hit": 0.7284,
+      "pixel_auc": 0.7189
+    },
+    "Shuffled control": {
+      "energy_in": 0.0327,
+      "energy_ratio": 1.0327,
+      "top_precision": 0.0319,
+      "top_recall": 0.1057,
+      "pointing_hit": 0.3333,
+      "pixel_auc": 0.5135
+    },
+    "Random (flat) map": {
+      "energy_in": 0.0323,
+      "energy_ratio": 1.0,
+      "top_precision": 0.0323,
+      "top_recall": 0.1,
+      "pointing_hit": 0.3477,
+      "pixel_auc": 0.5
+    }
+  },
+  "energy_ratio_by_type": {
+    "MA": 1.625395697327284,
+    "HE": 2.0837128773607483,
+    "EX": 2.306338223214506,
+    "SE": 1.7366275944471794
+  }
+}

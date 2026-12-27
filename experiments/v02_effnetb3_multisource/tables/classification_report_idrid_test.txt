@@ -1,0 +1,11 @@
+                  precision    recall  f1-score   support
+
+           No DR      0.765     0.765     0.765        34
+       Mild NPDR      0.000     0.000     0.000         5
+   Moderate NPDR      0.613     0.594     0.603        32
+     Severe NPDR      0.429     0.789     0.556        19
+Proliferative DR      0.667     0.154     0.250        13
+
+        accuracy                          0.602       103
+       macro avg      0.495     0.460     0.435       103
+    weighted avg      0.606     0.602     0.574       103

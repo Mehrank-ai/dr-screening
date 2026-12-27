@@ -1,0 +1,70 @@
+{
+  "run": "effnet_b3_run1",
+  "started": "2026-11-09T14:21:48",
+  "cfg": {
+    "arch": "tf_efficientnet_b3.ns_jft_in1k",
+    "img_size": 512,
+    "batch_size": 16,
+    "epochs": 20,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "label_smoothing": 0.05,
+    "warmup_epochs": 1,
+    "class_weighting": "1/sqrt(freq)",
+    "seed": 42,
+    "split": "APTOS 70/15/15 stratified, seed 42 (from notebook 01)"
+  },
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "timm": "1.0.30",
+  "gpus": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "n_images": {
+    "aptos/test": 550,
+    "aptos/train": 2563,
+    "aptos/val": 549,
+    "idrid/idrid_test": 103,
+    "idrid/idrid_train": 413,
+    "messidor2/external": 1744
+  },
+  "n_params_millions": 10.7,
+  "class_weights": [
+    0.496,
+    1.0952,
+    0.6667,
+    1.517,
+    1.2251
+  ],
+  "best_val_qwk": 0.8904,
+  "best_epoch": 15,
+  "train_minutes": 122.0,
+  "metrics": {
+    "aptos_val": {
+      "n": 549,
+      "qwk": 0.8904,
+      "accuracy": 0.8324,
+      "referable_auc": 0.9495
+    },
+    "aptos_test": {
+      "n": 550,
+      "qwk": 0.8843,
+      "accuracy": 0.8127,
+      "referable_auc": 0.9411
+    },
+    "messidor2": {
+      "n": 1744,
+      "qwk": 0.6159,
+      "accuracy": 0.6399,
+      "referable_auc": 0.7608
+    },
+    "idrid": {
+      "n": 516,
+      "qwk": 0.7399,
+      "accuracy": 0.5019,
+      "referable_auc": 0.9188
+    }
+  },
+  "finished": "2026-11-09T16:28:08"
+}
