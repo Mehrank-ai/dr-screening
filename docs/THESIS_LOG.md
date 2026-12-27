@@ -340,8 +340,17 @@ The groups are coarse, so grade 4 falls unevenly across the parts (only 6 in tra
   - **Ch4 additions:** §4.6 v02 results, §4.7 calibration and referral, §4.8 Grad-CAM, and an updated status section.
   - **Other changes:**
     - The subtitle is now "FYP-1 Final Term Progress Report".
-    - A broken `ef` in §3.11.4 was fixed.
+    - A broken `
+ef` in §3.11.4 was fixed.
   - **Result:** 59 pages, builds cleanly, and no new references were added.
+
+- **28 Dec 2026: code published on GitHub** (public): https://github.com/Mehrank-ai/dr-screening
+  - 127 files, 13 MB: code, notebooks, experiment logs, predictions, results and docs.
+  - Left out on purpose:
+    - model weights (`*.pth`);
+    - dataset images (APTOS and Messidor-2 licences forbid redistribution, so `results/figures/sample_grid.png` is excluded);
+    - secrets.
+  - Future changes: commit in `D:\FYP\dr-screening` and run `git push`.
 
 ## Limitations collected so far
 - Not a medical device; not validated on a local (Pakistani) population.
